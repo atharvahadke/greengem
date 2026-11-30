@@ -1,0 +1,8 @@
+{
+  "electricityRate": 5,
+  "currency": "INR",
+  "defaultBatteryVoltage": 3.85,
+  "chargingEfficiency": 0.85,
+  "timezone": "Asia/Kolkata",
+  "calculationVersion": 1
+}

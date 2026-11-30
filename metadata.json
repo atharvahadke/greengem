@@ -1,0 +1,6 @@
+{
+  "name": "Green Club – Mobile Fasting",
+  "description": "Environmental analytics platform tracking student mobile fasting sessions, estimated electricity conserved, and financial savings with GitHub-backed JSON persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
