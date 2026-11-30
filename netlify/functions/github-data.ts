@@ -180,9 +180,9 @@ function getGitHubConfig(): GitHubConfig | null {
     !token ||
     !owner ||
     !repo ||
-    token === 'your_github_token_here' ||
-    owner === 'your_github_username' ||
-    repo === 'your_repository_name'
+    token === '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' ||
+    owner === 'atharvahadke' ||
+    repo === 'greengem'
   ) {
     return null;
   }
