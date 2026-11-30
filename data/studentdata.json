@@ -1,3 +1,17 @@
 {
-  "students": []
+  "students": [
+    {
+      "id": "student-3d00c594",
+      "name": "Atharva Hadke",
+      "phoneManufacturer": "Poco",
+      "phoneModel": "M2 pro",
+      "batteryCapacityMah": 5000,
+      "batteryVoltage": 3.85,
+      "chargerWattage": 30,
+      "fullChargeTimeMinutes": 75,
+      "normalBatteryRuntimeHours": 10,
+      "avatarInitials": "AH",
+      "createdAt": "2026-11-30T18:05:26.762Z"
+    }
+  ]
 }
